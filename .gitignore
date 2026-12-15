@@ -1,0 +1,14 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local Python / helper scripts
+__pycache__/
+*.pyc
+inspect_content.py
+
+# Vercel
+.vercel

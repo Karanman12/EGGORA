@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EGGORA NUTRITION | Farm Fresh, 100% UV-Sanitized &amp; Protein-Rich Eggs</title>
+  <meta name="description" content="EGGORA Nutrition delivers farm-fresh, 100% UV-sanitized, chemical-free eggs with herbal hen feed and 11 safety checks across Delhi NCR. Call 9958809935.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><ellipse cx='50' cy='52' rx='34' ry='42' fill='%23E8801A'/><circle cx='50' cy='52' r='20' fill='%23FFB534'/><path d='M50 10 C50 10, 42 22, 50 25 C58 22, 50 10, 50 10 Z' fill='%232E7D32'/></svg>">
+
+  <!-- Google Fonts: Playfair Display + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'eg-cream': '#FDF6EC',
+            'eg-peach': '#FCEEDD',
+            'eg-border': '#F1ECE2',
+            'eg-orange': '#E8801A',
+            'eg-orange-hover': '#D46E0D',
+            'eg-yolk': '#FFB534',
+            'eg-ink': '#1F2420',
+            'eg-muted': '#6B6B6B',
+            'eg-brown': '#4A2E1B',
+            'eg-green': '#2E7D32'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FDF6EC;
+      color: #1F2420;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #E8801A;
+    }
+
+    .editorial-card {
+      background: #FFFFFF;
+      border: 1px solid #F1ECE2;
+      border-radius: 12px;
+      box-shadow: 0 2px 14px rgba(0, 0, 0, 0.05);
+      transition: box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .editorial-card:hover {
+      border-color: #E8801A;
+      box-shadow: 0 10px 26px rgba(120, 70, 10, 0.10);
+    }
+
+    .nav-link {
+      position: relative;
+      padding: 6px 0;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background-color: #E8801A;
+      border-radius: 2px;
+      transition: width 0.22s ease;
+    }
+
+    .nav-link:hover {
+      color: #E8801A;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .glass-toggle {
+      width: 48px;
+      height: 48px;
+      border-radius: 9999px;
+      background: rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .glass-toggle:hover {
+      background: rgba(232, 128, 26, 0.9);
+      border-color: #FFFFFF;
+    }
+
+    .reel-card {
+      border-radius: 18px;
+      overflow: hidden;
+      position: relative;
+      aspect-ratio: 9 / 15;
+      box-shadow: 0 8px 24px rgba(42, 38, 32, 0.12);
+      transition: box-shadow 0.25s ease;
+    }
+
+    .reel-card:hover {
+      box-shadow: 0 16px 32px rgba(42, 38, 32, 0.20);
+    }
+
+    @media (min-width: 1024px) {
+      .reel-stagger {
+        margin-top: 32px;
+      }
+    }
+
+    .medallion {
+      background: #FFFFFF;
+      border: 1.5px solid #F1ECE2;
+      box-shadow: 0 6px 20px rgba(74, 46, 27, 0.07);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .medallion:hover {
+      border-color: #E8801A;
+      box-shadow: 0 10px 24px rgba(232, 128, 26, 0.12);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-eg-yolk selection:text-eg-ink pb-16 md:pb-0">
+
+  <!-- ================= EGGOZ+ STYLE STICKY WHITE NAVBAR ================= -->
+  <header class="sticky top-0 z-50 bg-white border-b border-[#EFE7D8] shadow-[0_2px_16px_rgba(31,36,32,0.04)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-[84px]">
+
+        <!-- Left: Brand Logo -->
+        <a href="#hero" class="flex items-center gap-2.5 shrink-0">
+          <div class="w-10 h-11 flex items-center justify-center">
+            <svg viewBox="0 0 100 120" class="w-full h-full">
+              <ellipse cx="50" cy="62" rx="36" ry="46" fill="#FDF6EC" stroke="#1F2420" stroke-width="5"/>
+              <circle cx="50" cy="64" r="19" fill="#E8801A"/>
+              <circle cx="45" cy="59" r="13" fill="#FFB534" opacity="0.85"/>
+              <ellipse cx="42" cy="54" rx="4" ry="2" fill="#FFFFFF" opacity="0.7"/>
+              <path d="M50 20 C50 20 62 10 68 18 C72 24 64 32 50 28 Z" fill="#2E7D32"/>
+            </svg>
+          </div>
+          <div>
+            <div class="text-[22px] font-extrabold tracking-tight text-eg-ink leading-none">
+              EGG<span class="text-eg-orange">O</span>RA
+            </div>
+            <div class="text-[9px] tracking-[0.28em] uppercase font-bold text-eg-muted mt-0.5">
+              NUTRITION
+            </div>
+          </div>
+        </a>
+
+        <!-- Center: Clean Single-Row Editorial Navigation -->
+        <nav class="hidden lg:flex items-center space-x-7 text-[14px] font-medium text-eg-ink">
+          <a href="#hero" class="nav-link">Home</a>
+          <a href="#products" class="nav-link">Our Eggs</a>
+          <a href="#yolk-secret" class="nav-link">Herbal Feed</a>
+          <a href="#farm-story" class="nav-link">Farm Story</a>
+          <a href="#safety-checks" class="nav-link">11 Safety Checks</a>
+          <a href="#nutrition" class="nav-link">Nutrition</a>
+          <a href="#recipes" class="nav-link">Recipes</a>
+          <a href="#contact" class="nav-link">Contact Us</a>
+        </nav>
+
+        <!-- Right: Sleek Utility Pills (Phone + Order Fresh CTA) -->
+        <div class="flex items-center gap-2.5 shrink-0">
+          <a href="tel:+919958809935" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-eg-cream border border-[#EAE0CF] text-xs font-semibold text-eg-ink hover:border-eg-orange hover:text-eg-orange transition-colors">
+            <i class="fa-solid fa-phone text-[11px] text-eg-orange"></i>
+            <span>9958809935</span>
+          </a>
+          <a href="https://wa.me/919958809935?text=Hi%20EGGORA%20Team!%20I%20would%20like%20to%20order%20farm-fresh%20eggs." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-eg-orange hover:bg-eg-orange-hover text-white text-xs sm:text-[13px] font-semibold shadow-sm transition-colors">
+            <i class="fa-brands fa-whatsapp text-sm"></i>
+            <span>Order Fresh</span>
+          </a>
+          <button id="mobile-menu-btn" class="lg:hidden p-2 text-eg-ink hover:text-eg-orange" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-eg-border space-y-1.5 text-sm font-medium text-eg-ink">
+        <a href="#hero" class="block py-2 hover:text-eg-orange">Home</a>
+        <a href="#products" class="block py-2 hover:text-eg-orange">Our Eggs</a>
+        <a href="#yolk-secret" class="block py-2 hover:text-eg-orange">Herbal Feed</a>
+        <a href="#farm-story" class="block py-2 hover:text-eg-orange">Farm Story</a>
+        <a href="#safety-checks" class="block py-2 hover:text-eg-orange">11 Safety Checks</a>
+        <a href="#nutrition" class="block py-2 hover:text-eg-orange">Nutrition Facts</a>
+        <a href="#recipes" class="block py-2 hover:text-eg-orange">Recipes</a>
+        <a href="#contact" class="block py-2 hover:text-eg-orange">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= FULL-BLEED CINEMATIC VIDEO HERO ================= -->
+  <section id="hero" class="relative w-full h-[76vh] min-h-[520px] max-h-[780px] overflow-hidden bg-eg-ink">
+    <video id="hero-video" class="absolute inset-0 w-full h-full object-cover" autoplay muted loop playsinline poster="assets/images/hero-egg-yolk.jpg">
+      <source src="assets/videos/hero-brand.mp4" type="video/mp4">
+    </video>
+
+    <!-- Subtle editorial gradient scrim for legibility without hiding the film -->
+    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-black/20"></div>
+
+    <!-- Top-left Brand Watermark (Eggoz style) -->
+    <div class="absolute top-6 left-6 sm:left-10 z-10 flex items-center gap-2 text-white/90">
+      <span class="text-sm sm:text-base font-extrabold tracking-[0.18em] uppercase">EGGORA</span>
+      <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/25 font-medium">Farm Fresh Film</span>
+    </div>
+
+    <!-- Bottom Editorial Copy & CTAs -->
+    <div class="relative z-10 h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-end pb-12 sm:pb-16">
+      <div class="max-w-2xl space-y-4">
+        <p class="eyebrow text-eg-yolk">100% UV-SANITIZED &bull; HERBAL HEN FEED &bull; 11 SAFETY CHECKS</p>
+        <h1 class="font-serif text-3xl sm:text-5xl lg:text-[54px] font-bold text-white leading-[1.12]">
+          Pure Farm-Fresh Eggs, Collected Every Morning.
+        </h1>
+        <p class="text-sm sm:text-base text-white/85 max-w-xl leading-relaxed">
+          Naturally deep-orange yolks from hens nourished on maize, bajra, marigold &amp; turmeric. Zero antibiotics, zero hormones—delivered straight to Delhi NCR homes.
+        </p>
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <a href="#products" class="px-6 py-3 rounded-md bg-eg-orange hover:bg-eg-orange-hover text-white text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors shadow-lg">
+            Explore Our Eggs
+          </a>
+          <a href="https://wa.me/919958809935?text=Hi%20EGGORA!%20I%20want%20to%20order%20fresh%20eggs." target="_blank" class="px-6 py-3 rounded-md bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/40 text-white text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors inline-flex items-center gap-2">
+            <i class="fa-brands fa-whatsapp text-base text-[#25D366]"></i> Order on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Glassmorphic Play/Pause Control (Bottom-Right) -->
+    <button onclick="toggleVideo('hero-video', this)" class="glass-toggle absolute bottom-6 right-6 sm:right-10 z-20" aria-label="Pause or Play Hero Video" title="Pause / Play Video">
+      <i class="fa-solid fa-pause text-sm"></i>
+    </button>
+
+    <!-- Subtle Disclaimer Bottom-Left -->
+    <div class="hidden sm:block absolute bottom-3 left-6 sm:left-10 z-10 text-[11px] text-white/60">
+      Visual representation of EGGORA farm-to-table quality.
+    </div>
+  </section>
+
+  <!-- ================= SECTION 1: EVERYDAY NUTRITION (PRODUCTS) ================= -->
+  <section id="products" class="py-20 bg-eg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+        <p class="eyebrow">YOUR DAILY DOSE OF NUTRITION</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-eg-ink">
+          Everyday nutrition, backed by quality you can trust.
+        </h2>
+        <p class="text-sm text-eg-muted leading-relaxed">
+          Choose your preferred egg variety and pack size. Every carton is UV-sanitized, batch-stamped, and delivered fresh from our partner farms.
+        </p>
+      </div>
+
+      <!-- 4-Column Studio Product Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Card 1: Premium Brown Eggs -->
+        <article class="editorial-card flex flex-col overflow-hidden">
+          <div class="aspect-[4/3] bg-[#FDF6EC] overflow-hidden">
+            <img id="img-product-brown" src="assets/images/product-brown.jpg" alt="EGGORA Premium Brown Eggs Carton" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between text-[11px] font-semibold text-eg-orange uppercase tracking-wider mb-1">
+                <span>Most Loved</span>
+                <span>12.6g Protein/100g</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-eg-ink">Premium Brown Eggs</h3>
+              <p class="text-xs text-eg-muted mt-1 leading-relaxed">
+                Rich, thick-shelled brown eggs with naturally vibrant orange yolks.
+              </p>
+            </div>
+
+            <div class="space-y-3">
+              <div id="pack-selector-brown" class="grid grid-cols-3 gap-1.5">
+                <button type="button" onclick="selectPack('brown', '6 Eggs', this)" class="pack-btn py-1.5 text-xs font-semibold rounded border border-eg-border text-eg-ink hover:border-eg-orange">6 Eggs</button>
+                <button type="button" onclick="selectPack('brown', '10 Eggs', this)" class="pack-btn py-1.5 text-xs font-bold rounded border border-eg-orange bg-eg-orange text-white">10 Eggs</button>
+                <button type="button" onclick="selectPack('brown', '25 Eggs', this)" class="pack-btn py-1.5 text-xs font-semibold rounded border border-eg-border text-eg-ink hover:border-eg-orange">25 Eggs</button>
+              </div>
+              <a id="wa-btn-brown" href="https://wa.me/919958809935?text=Hi%20EGGORA!%20I%20would%20like%20to%20order%20EGGORA%20Premium%20Brown%20Eggs%20(Pack%20of%2010%20Eggs)." target="_blank" class="block w-full py-2.5 rounded-md bg-eg-orange hover:bg-eg-orange-hover text-white text-center text-xs font-bold uppercase tracking-wider transition-colors">
+                Order on WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Farm Fresh White Eggs -->
+        <article class="editorial-card flex flex-col overflow-hidden">
+          <div class="aspect-[4/3] bg-[#FDF6EC] overflow-hidden">
+            <img id="img-product-white" src="assets/images/product-white.jpg" alt="EGGORA Farm Fresh White Eggs Carton" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between text-[11px] font-semibold text-eg-orange uppercase tracking-wider mb-1">
+                <span>Daily Classic</span>
+                <span>UV-Sanitized</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-eg-ink">Farm Fresh White Eggs</h3>
+              <p class="text-xs text-eg-muted mt-1 leading-relaxed">
+                Spotless, farm-fresh white eggs ideal for everyday family breakfasts &amp; baking.
+              </p>
+            </div>
+
+            <div class="space-y-3">
+              <div id="pack-selector-white" class="grid grid-cols-3 gap-1.5">
+                <button type="button" onclick="selectPack('white', '6 Eggs', this)" class="pack-btn py-1.5 text-xs font-semibold rounded border border-eg-border text-eg-ink hover:border-eg-orange">6 Eggs</button>
+                <button type="button" onclick="selectPack('white', '10 Eggs', this)" class="pack-btn py-1.5 text-xs font-bold rounded border border-eg-orange bg-eg-orange text-white">10 Eggs</button>
+                <button type="button" onclick="selectPack('white', '25 Eggs', this)" class="pack-btn py-1.5 text-xs font-semibold rounded border border-eg-border text-eg-ink hover:border-eg-orange">25 Eggs</button>
+              </div>
+              <a id="wa-btn-white" href="https://wa.me/919958809935?text=Hi%20EGGORA!%20I%20would%20like%20to%20order%20EGGORA%20Farm%20Fresh%20White%20Eggs%20(Pack%20of%2010%20Eggs)." target="_blank" class="block w-full py-2.5 rounded-md bg-eg-orange hover:bg-eg-orange-hover text-white text-center text-xs font-bold uppercase tracking-wider transition-colors">
+                Order on WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Free-Range Organic Eggs -->
+        <article class="editorial-card flex flex-col overflow-hidden">
+          <div class="aspect-[4/3] bg-[#FDF6EC] overflow-hidden">
+            <img id="img-product-organic" src="assets/images/product-organic.jpg" alt="EGGORA Free-Range Organic Eggs" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between text-[11px] font-semibold text-eg-green uppercase tracking-wider mb-1">
+                <span>Free-Range</span>
+                <span>Omega-3 + Vit D</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-eg-ink">Free-Range Organic</h3>
+              <p class="text-xs text-eg-muted mt-1 leading-relaxed">
+                Laid by pasture-roaming hens nourished on 100% organic herbal grains.
+              </p>
+            </div>
+
+            <div class="space-y-3">
+              <div id="pack-selector-organic" class="grid grid-cols-3 gap-1.5">
+                <button type="button" onclick="selectPack('organic', '6 Eggs', this)" class="pack-btn py-1.5 text-xs font-semibold rounded border border-eg-border text-eg-ink hover:border-eg-orange">6 Eggs</button>
+                <button type="button" onclick="selectPack('organic', '10 Eggs', this)" class="pack-btn py-1.5 text-xs font-bold rounded border border-eg-orange bg-eg-orange text-white">10 Eggs</button>
+                <button type="button" onclick="selectPack('organic', '25 Eggs', this)" class="pack-btn py-1.5 text-xs font-semibold rounded border border-eg-border text-eg-ink hover:border-eg-orange">25 Eggs</button>
+              </div>
+              <a id="wa-btn-organic" href="https://wa.me/919958809935?text=Hi%20EGGORA!%20I%20would%20like%20to%20order%20EGGORA%20Free-Range%20Organic%20Eggs%20(Pack%20of%2010%20Eggs)." target="_blank" class="block w-full py-2.5 rounded-md bg-eg-orange hover:bg-eg-orange-hover text-white text-center text-xs font-bold uppercase tracking-wider transition-colors">
+                Order on WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Desi / Kadaknath Eggs -->
+        <article class="editorial-card flex flex-col overflow-hidden">
+          <div class="aspect-[4/3] bg-[#FDF6EC] overflow-hidden">
+            <img id="img-product-desi" src="assets/images/product-desi.jpg" alt="EGGORA Country Desi Kadaknath Eggs" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between text-[11px] font-semibold text-eg-brown uppercase tracking-wider mb-1">
+                <span>Artisanal Desi</span>
+                <span>Immunity Rich</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-eg-ink">Desi &amp; Kadaknath</h3>
+              <p class="text-xs text-eg-muted mt-1 leading-relaxed">
+                Nutrient-dense indigenous country eggs prized for natural minerals &amp; flavour.
+              </p>
+            </div>
+
+            <div class="space-y-3">
+              <div id="pack-selector-desi" class="grid grid-cols-3 gap-1.5">
+                <button type="button" onclick="selectPack('desi', '6 Eggs', this)" class="pack-btn py-1.5 text-xs font-bold rounded border border-eg-orange bg-eg-orange text-white">6 Eggs</button>
+                <button type="button" onclick="selectPack('desi', '10 Eggs', this)" class="pack-btn py-1.5 text-xs font-semibold rounded border border-eg-border text-eg-ink hover:border-eg-orange">10 Eggs</button>
+                <button type="button" onclick="selectPack('desi', '25 Eggs', this)" class="pack-btn py-1.5 text-xs font-semibold rounded border border-eg-border text-eg-ink hover:border-eg-orange">25 Eggs</button>
+              </div>
+              <a id="wa-btn-desi" href="https://wa.me/919958809935?text=Hi%20EGGORA!%20I%20would%20like%20to%20order%20EGGORA%20Desi%20%26%20Kadaknath%20Eggs%20(Pack%20of%206%20Eggs)." target="_blank" class="block w-full py-2.5 rounded-md bg-eg-orange hover:bg-eg-orange-hover text-white text-center text-xs font-bold uppercase tracking-wider transition-colors">
+                Order on WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 2: WHAT MAKES OUR YOLKS ORANGE (RADIAL FEED DIAGRAM) ================= -->
+  <section id="yolk-secret" class="py-20 bg-eg-cream border-t border-eg-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+        <p class="eyebrow">THE SECRET BEHIND OUR SIGNATURE ORANGE YOLK</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-eg-ink">
+          What makes our yolks naturally orange
+        </h2>
+        <p class="text-sm text-eg-muted">
+          No synthetic dyes or artificial colour enhancers. Our hens thrive on a 100% vegetarian, herbal-enriched grain diet.
+        </p>
+      </div>
+
+      <!-- 3-Column Editorial Radial Layout -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+
+        <!-- Left 3 Ingredients -->
+        <div class="lg:col-span-4 space-y-5">
+          <div class="medallion rounded-2xl p-5 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-full bg-amber-50 border border-amber-200 flex items-center justify-center shrink-0 text-eg-orange text-lg">
+              <i class="fa-solid fa-wheat-awn"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-eg-orange">Natural Carotenoids</span>
+              <h3 class="font-serif text-lg font-bold text-eg-ink">Golden Maize</h3>
+              <p class="text-xs text-eg-muted mt-0.5">Sun-ripened corn gives energy and naturally deepens yolk colour.</p>
+            </div>
+          </div>
+
+          <div class="medallion rounded-2xl p-5 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-full bg-orange-50 border border-orange-200 flex items-center justify-center shrink-0 text-eg-orange text-lg">
+              <i class="fa-solid fa-sun"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-eg-orange">Lutein For Vibrant Yolk</span>
+              <h3 class="font-serif text-lg font-bold text-eg-ink">Marigold Petals</h3>
+              <p class="text-xs text-eg-muted mt-0.5">Rich in lutein &amp; antioxidants for eye health and golden-orange yolks.</p>
+            </div>
+          </div>
+
+          <div class="medallion rounded-2xl p-5 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-full bg-yellow-50 border border-yellow-200 flex items-center justify-center shrink-0 text-amber-600 text-lg">
+              <i class="fa-solid fa-mortar-pestle"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-eg-orange">Natural Immunity Booster</span>
+              <h3 class="font-serif text-lg font-bold text-eg-ink">Turmeric Root</h3>
+              <p class="text-xs text-eg-muted mt-0.5">Herbal curcumin keeps hens healthy without antibiotics.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Center Circular Hen Photo -->
+        <div class="lg:col-span-4 flex flex-col items-center justify-center">
+          <div class="relative w-64 h-64 sm:w-80 sm:h-80 rounded-full p-2.5 bg-white border-2 border-eg-border shadow-xl">
+            <img src="assets/images/hen-feed.jpg" alt="EGGORA Hen Eating Herbal Grain Feed" class="w-full h-full object-cover rounded-full">
+            <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-eg-ink text-white text-[11px] font-bold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-md whitespace-nowrap">
+              100% Herbal Vegetarian Feed
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 3 Ingredients -->
+        <div class="lg:col-span-4 space-y-5">
+          <div class="medallion rounded-2xl p-5 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-full bg-emerald-50 border border-emerald-200 flex items-center justify-center shrink-0 text-eg-green text-lg">
+              <i class="fa-solid fa-seedling"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-eg-orange">Mineral &amp; Fibre Rich</span>
+              <h3 class="font-serif text-lg font-bold text-eg-ink">Bajra Millet</h3>
+              <p class="text-xs text-eg-muted mt-0.5">Indian pearl millet supplies iron, phosphorus, and steady nutrition.</p>
+            </div>
+          </div>
+
+          <div class="medallion rounded-2xl p-5 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-full bg-amber-50 border border-amber-200 flex items-center justify-center shrink-0 text-eg-orange text-lg">
+              <i class="fa-solid fa-droplet"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-eg-orange">Vitamin E &amp; Omega-3</span>
+              <h3 class="font-serif text-lg font-bold text-eg-ink">Sunflower &amp; Flax</h3>
+              <p class="text-xs text-eg-muted mt-0.5">Cold-pressed seeds enrich every egg with healthy fatty acids.</p>
+            </div>
+          </div>
+
+          <div class="medallion rounded-2xl p-5 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-full bg-stone-100 border border-stone-200 flex items-center justify-center shrink-0 text-eg-brown text-lg">
+              <i class="fa-solid fa-dumbbell"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-eg-orange">Bioavailable Amino Acids</span>
+              <h3 class="font-serif text-lg font-bold text-eg-ink">Roasted Soybean</h3>
+              <p class="text-xs text-eg-muted mt-0.5">Clean plant protein yielding 12.6g complete protein per 100g.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 3: FARM-TO-TABLE TRANSPARENCY (VIDEO SPLIT) ================= -->
+  <section id="farm-story" class="py-20 bg-white border-t border-eg-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Left Editorial Copy -->
+        <div class="lg:col-span-5 space-y-6">
+          <p class="eyebrow">FARM TO TABLE TRANSPARENCY</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-eg-ink leading-tight">
+            A Promise of Quality, Every Day
+          </h2>
+          <p class="text-sm sm:text-base text-eg-muted leading-relaxed">
+            From partner farms to your breakfast table in under 24 hours. Every EGGORA batch is collected fresh each morning, graded without bare-hand contact, UV-sanitized, and stamped with its packaging date.
+          </p>
+          <ul class="space-y-3 text-sm text-eg-ink">
+            <li class="flex items-center gap-3">
+              <span class="w-6 h-6 rounded-full bg-eg-peach text-eg-orange flex items-center justify-center text-xs"><i class="fa-solid fa-check"></i></span>
+              <span><strong>24-Hour Collection:</strong> Morning harvest to cold-chain dispatch</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-6 h-6 rounded-full bg-eg-peach text-eg-orange flex items-center justify-center text-xs"><i class="fa-solid fa-check"></i></span>
+              <span><strong>Biosecure Grading:</strong> Gloved handling &amp; eco-pulp trays</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="w-6 h-6 rounded-full bg-eg-peach text-eg-orange flex items-center justify-center text-xs"><i class="fa-solid fa-check"></i></span>
+              <span><strong>Zero Hormones:</strong> Clean herbal nutrition at every stage</span>
+            </li>
+          </ul>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#safety-checks" class="px-6 py-3 rounded-md bg-eg-orange hover:bg-eg-orange-hover text-white text-xs font-bold uppercase tracking-wider transition-colors">
+              11 Safety Checks
+            </a>
+            <a href="#contact" class="px-6 py-3 rounded-md bg-[#EFECE6] hover:bg-[#E5DFD5] text-eg-ink text-xs font-bold uppercase tracking-wider transition-colors">
+              Order Direct
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 16:9 Looping Video -->
+        <div class="lg:col-span-7">
+          <div class="relative rounded-2xl overflow-hidden shadow-xl border border-eg-border bg-eg-ink aspect-video">
+            <video id="farm-video" class="w-full h-full object-cover" autoplay muted loop playsinline poster="assets/images/farm-packing.jpg">
+              <source src="assets/videos/farm-to-table.mp4" type="video/mp4">
+            </video>
+            <button onclick="toggleVideo('farm-video', this)" class="glass-toggle absolute bottom-4 right-4 z-10" aria-label="Pause or Play Farm Video">
+              <i class="fa-solid fa-pause text-sm"></i>
+            </button>
+          </div>
+          <p class="text-[11px] text-eg-muted mt-2.5 text-right italic">
+            EGGORA biosecure farm-to-pack workflow
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 4: 11 SAFETY CHECKS (WIDE VIDEO + GRID) ================= -->
+  <section id="safety-checks" class="py-20 bg-eg-peach border-t border-eg-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+        <p class="eyebrow">ZERO COMPROMISE</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-eg-ink">
+          11 Safety Checks
+        </h2>
+        <p class="text-sm text-eg-muted leading-relaxed">
+          Every single egg undergoes rigorous farm biosecurity, candling, UV-C sanitization, and lab verification before earning the EGGORA seal.
+        </p>
+      </div>
+
+      <!-- Wide 16:9 Safety Lab Video -->
+      <div class="relative rounded-2xl overflow-hidden shadow-xl border border-[#E8D5BE] bg-eg-ink aspect-video max-w-5xl mx-auto mb-14">
+        <video id="safety-video" class="w-full h-full object-cover" autoplay muted loop playsinline poster="assets/images/safety-lab.jpg">
+          <source src="assets/videos/safety-checks.mp4" type="video/mp4">
+        </video>
+        <button onclick="toggleVideo('safety-video', this)" class="glass-toggle absolute bottom-4 right-4 z-10" aria-label="Pause or Play Safety Checks Video">
+          <i class="fa-solid fa-pause text-sm"></i>
+        </button>
+      </div>
+
+      <!-- Clean 11 Safety Checks Grid -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5 max-w-5xl mx-auto">
+        <div class="bg-white/90 rounded-xl p-4 border border-[#EDD9C0] flex items-center gap-3">
+          <span class="w-7 h-7 rounded-full bg-eg-orange text-white text-xs font-bold flex items-center justify-center shrink-0">01</span>
+          <span class="text-xs font-semibold text-eg-ink">Microbial Testing</span>
+        </div>
+        <div class="bg-white/90 rounded-xl p-4 border border-[#EDD9C0] flex items-center gap-3">
+          <span class="w-7 h-7 rounded-full bg-eg-orange text-white text-xs font-bold flex items-center justify-center shrink-0">02</span>
+          <span class="text-xs font-semibold text-eg-ink">Herbal Feed Control</span>
+        </div>
+        <div class="bg-white/90 rounded-xl p-4 border border-[#EDD9C0] flex items-center gap-3">
+          <span class="w-7 h-7 rounded-full bg-eg-orange text-white text-xs font-bold flex items-center justify-center shrink-0">03</span>
+          <span class="text-xs font-semibold text-eg-ink">100% UV Sanitization</span>
+        </div>
+        <div class="bg-white/90 rounded-xl p-4 border border-[#EDD9C0] flex items-center gap-3">
+          <span class="w-7 h-7 rounded-full bg-eg-orange text-white text-xs font-bold flex items-center justify-center shrink-0">04</span>
+          <span class="text-xs font-semibold text-eg-ink">Hygienic Cleaning</span>
+        </div>
+        <div class="bg-white/90 rounded-xl p-4 border border-[#EDD9C0] flex items-center gap-3">
+          <span class="w-7 h-7 rounded-full bg-eg-orange text-white text-xs font-bold flex items-center justify-center shrink-0">05</span>
+          <span class="text-xs font-semibold text-eg-ink">Candling Biosecurity</span>
+        </div>
+        <div class="bg-white/90 rounded-xl p-4 border border-[#EDD9C0] flex items-center gap-3">
+          <span class="w-7 h-7 rounded-full bg-eg-orange text-white text-xs font-bold flex items-center justify-center shrink-0">06</span>
+          <span class="text-xs font-semibold text-eg-ink">Shell Strength Check</span>
+        </div>
+        <div class="bg-white/90 rounded-xl p-4 border border-[#EDD9C0] flex items-center gap-3">
+          <span class="w-7 h-7 rounded-full bg-eg-orange text-white text-xs font-bold flex items-center justify-center shrink-0">07</span>
+          <span class="text-xs font-semibold text-eg-ink">Temperature Control</span>
+        </div>
+        <div class="bg-white/90 rounded-xl p-4 border border-[#EDD9C0] flex items-center gap-3">
+          <span class="w-7 h-7 rounded-full bg-eg-orange text-white text-xs font-bold flex items-center justify-center shrink-0">08</span>
+          <span class="text-xs font-semibold text-eg-ink">pH Balance Test</span>
+        </div>
+        <div class="bg-white/90 rounded-xl p-4 border border-[#EDD9C0] flex items-center gap-3">
+          <span class="w-7 h-7 rounded-full bg-eg-orange text-white text-xs font-bold flex items-center justify-center shrink-0">09</span>
+          <span class="text-xs font-semibold text-eg-ink">Haugh Freshness Test</span>
+        </div>
+        <div class="bg-white/90 rounded-xl p-4 border border-[#EDD9C0] flex items-center gap-3">
+          <span class="w-7 h-7 rounded-full bg-eg-orange text-white text-xs font-bold flex items-center justify-center shrink-0">10</span>
+          <span class="text-xs font-semibold text-eg-ink">Zero Antibiotic Screen</span>
+        </div>
+        <div class="bg-white/90 rounded-xl p-4 border border-[#EDD9C0] flex items-center gap-3 sm:col-span-2 lg:col-span-2">
+          <span class="w-7 h-7 rounded-full bg-eg-green text-white text-xs font-bold flex items-center justify-center shrink-0">11</span>
+          <span class="text-xs font-semibold text-eg-ink">Tamper-Proof FSSAI Batch Seal &amp; Traceability</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SECTION 5: SOCIAL FEED / COMMUNITY REELS ================= -->
+  <section id="social-feed" class="py-20 bg-eg-peach border-t border-[#EED9C0]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+        <p class="eyebrow">EGGORA SOCIAL FEED</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-eg-ink">
+          Where good nutrition brings us together.
+        </h2>
+        <p class="text-sm text-eg-muted">
+          Tap any reel to pause or play—see how Delhi NCR kitchens, athletes, and families fuel up with EGGORA.
+        </p>
+      </div>
+
+      <!-- 4 Staggered Vertical 9:15 Reel Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-start">
+
+        <!-- Reel 1 -->
+        <article class="reel-card bg-eg-ink cursor-pointer" onclick="toggleReel(this)">
+          <video class="w-full h-full object-cover" autoplay muted loop playsinline poster="assets/images/recipe-shakshuka.jpg">
+            <source src="assets/videos/reel-1.mp4" type="video/mp4">
+          </video>
+          <div class="reel-play-indicator hidden absolute inset-0 bg-black/30 flex items-center justify-center">
+            <div class="w-14 h-14 rounded-full bg-white/90 text-eg-ink flex items-center justify-center shadow-lg">
+              <i class="fa-solid fa-play text-lg ml-0.5"></i>
+            </div>
+          </div>
+          <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-black/45 backdrop-blur-md border border-white/40 text-white text-[10px] font-semibold">
+            <i class="fa-solid fa-film mr-1"></i> Reel
+          </span>
+        </article>
+
+        <!-- Reel 2 (Staggered) -->
+        <article class="reel-card reel-stagger bg-eg-ink cursor-pointer" onclick="toggleReel(this)">
+          <video class="w-full h-full object-cover" autoplay muted loop playsinline poster="assets/images/hen-feed.jpg">
+            <source src="assets/videos/reel-2.mp4" type="video/mp4">
+          </video>
+          <div class="reel-play-indicator hidden absolute inset-0 bg-black/30 flex items-center justify-center">
+            <div class="w-14 h-14 rounded-full bg-white/90 text-eg-ink flex items-center justify-center shadow-lg">
+              <i class="fa-solid fa-play text-lg ml-0.5"></i>
+            </div>
+          </div>
+          <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-black/45 backdrop-blur-md border border-white/40 text-white text-[10px] font-semibold">
+            <i class="fa-solid fa-film mr-1"></i> Reel
+          </span>
+        </article>
+
+        <!-- Reel 3 -->
+        <article class="reel-card bg-eg-ink cursor-pointer" onclick="toggleReel(this)">
+          <video class="w-full h-full object-cover" autoplay muted loop playsinline poster="assets/images/safety-lab.jpg">
+            <source src="assets/videos/reel-3.mp4" type="video/mp4">
+          </video>
+          <div class="reel-play-indicator hidden absolute inset-0 bg-black/30 flex items-center justify-center">
+            <div class="w-14 h-14 rounded-full bg-white/90 text-eg-ink flex items-center justify-center shadow-lg">
+              <i class="fa-solid fa-play text-lg ml-0.5"></i>
+            </div>
+          </div>
+          <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-black/45 backdrop-blur-md border border-white/40 text-white text-[10px] font-semibold">
+            <i class="fa-solid fa-film mr-1"></i> Reel
+          </span>
+        </article>
+
+        <!-- Reel 4 (Staggered) -->
+        <article class="reel-card reel-stagger bg-eg-ink cursor-pointer" onclick="toggleReel(this)">
+          <video class="w-full h-full object-cover" autoplay muted loop playsinline poster="assets/images/recipe-omelette.jpg">
+            <source src="assets/videos/reel-4.mp4" type="video/mp4">
+          </video>
+          <div class="reel-play-indicator hidden absolute inset-0 bg-black/30 flex items-center justify-center">
+            <div class="w-14 h-14 rounded-full bg-white/90 text-eg-ink flex items-center justify-center shadow-lg">
+              <i class="fa-solid fa-play text-lg ml-0.5"></i>
+            </div>
+          </div>
+          <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-black/45 backdrop-blur-md border border-white/40 text-white text-[10px] font-semibold">
+            <i class="fa-solid fa-film mr-1"></i> Reel
+          </span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 6: LAB NUTRITION FACTS ================= -->
+  <section id="nutrition" class="py-20 bg-white border-t border-eg-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <div class="lg:col-span-6 space-y-6">
+          <p class="eyebrow">VERIFIED NUTRITIONAL PROFILE</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-eg-ink">
+            Nutritious, Fresh &amp; Healthy. Real Fuel For Life.
+          </h2>
+          <p class="text-sm sm:text-base text-eg-muted leading-relaxed">
+            Our hens' herbal feed profile translates into eggs enriched with bioavailable protein, bone-building minerals, Vitamin D, and vital Omega-3 fatty acids.
+          </p>
+
+          <div class="grid grid-cols-3 gap-3">
+            <div class="bg-eg-cream p-4 rounded-xl border border-eg-border text-center">
+              <span class="block font-serif text-2xl sm:text-3xl font-bold text-eg-ink">12.6g</span>
+              <span class="text-[11px] font-semibold text-eg-muted">Protein / 100g</span>
+            </div>
+            <div class="bg-eg-cream p-4 rounded-xl border border-eg-border text-center">
+              <span class="block font-serif text-2xl sm:text-3xl font-bold text-eg-orange">6.5g</span>
+              <span class="text-[11px] font-semibold text-eg-muted">Protein / Egg</span>
+            </div>
+            <div class="bg-eg-cream p-4 rounded-xl border border-eg-border text-center">
+              <span class="block font-serif text-2xl sm:text-3xl font-bold text-eg-green">143</span>
+              <span class="text-[11px] font-semibold text-eg-muted">Energy (kcal)</span>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-eg-cream border border-eg-border flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-lg bg-white text-eg-orange font-bold flex items-center justify-center text-xs border border-eg-border">
+                fssai
+              </div>
+              <div>
+                <p class="text-xs font-bold text-eg-ink">Food Safety &amp; Standards Authority of India</p>
+                <p class="text-[11px] text-eg-muted">Lic. Nos. <strong>233260110004790</strong> &amp; <strong>10012011000168</strong></p>
+              </div>
+            </div>
+            <span class="text-xs font-bold text-eg-green bg-emerald-50 px-2.5 py-1 rounded-md border border-emerald-200 hidden sm:inline-block">
+              Certified
+            </span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="bg-eg-cream rounded-2xl p-6 sm:p-8 border border-eg-border shadow-sm">
+            <div class="flex items-center justify-between pb-4 border-b-2 border-eg-ink">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-eg-ink">Nutrition Facts</h3>
+                <p class="text-xs text-eg-muted">Approximate values per 100g serving</p>
+              </div>
+              <span class="text-xs font-bold text-eg-orange bg-white px-3 py-1 rounded-full border border-eg-border">
+                Lab Tested
+              </span>
+            </div>
+
+            <div class="divide-y divide-eg-border text-sm">
+              <div class="py-3 flex justify-between font-bold text-eg-ink">
+                <span>Energy</span><span>143 kcal</span>
+              </div>
+              <div class="py-3 flex justify-between">
+                <span class="font-medium text-eg-ink">Total Protein</span><span class="font-bold">12.6 g</span>
+              </div>
+              <div class="py-3 flex justify-between">
+                <span class="font-medium text-eg-ink">Total Fat</span><span class="font-bold">9.5 g</span>
+              </div>
+              <div class="py-2 pl-4 flex justify-between text-xs text-eg-muted">
+                <span>Saturated Fat</span><span>3.1 g</span>
+              </div>
+              <div class="py-2 pl-4 flex justify-between text-xs text-eg-muted">
+                <span>Cholesterol</span><span>372 mg</span>
+              </div>
+              <div class="py-3 flex justify-between">
+                <span class="font-medium text-eg-ink">Carbohydrates</span><span class="font-bold">0.7 g</span>
+              </div>
+              <div class="py-3 flex justify-between">
+                <span class="font-medium text-eg-ink">Calcium</span><span class="font-bold">54 mg</span>
+              </div>
+              <div class="py-3 flex justify-between">
+                <span class="font-medium text-eg-ink">Phosphorus</span><span class="font-bold">176 mg</span>
+              </div>
+              <div class="py-3 flex justify-between text-eg-green font-semibold">
+                <span><i class="fa-solid fa-sun text-eg-orange mr-1.5"></i>Vitamin D + Omega 3</span>
+                <span>Naturally Enriched</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 7: RECIPES & KITCHEN JOURNAL ================= -->
+  <section id="recipes" class="py-20 bg-eg-cream border-t border-eg-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+        <p class="eyebrow">THE EGGORA KITCHEN</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-eg-ink">
+          Thoughtful reads for everyday nutrition.
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="editorial-card overflow-hidden">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="assets/images/recipe-shakshuka.jpg" alt="Spiced Morning Shakshuka" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-eg-orange">12 Mins &bull; 19g Protein</span>
+            <h3 class="font-serif text-xl font-bold text-eg-ink">Spiced Morning Shakshuka</h3>
+            <p class="text-xs text-eg-muted leading-relaxed">
+              Poach three EGGORA brown eggs in simmered tomato-cumin sauce for a rich, deeply satisfying breakfast.
+            </p>
+          </div>
+        </article>
+
+        <article class="editorial-card overflow-hidden">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="assets/images/recipe-omelette.jpg" alt="Cheese Chilli Herb Omelette" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-eg-orange">7 Mins &bull; 21g Protein</span>
+            <h3 class="font-serif text-xl font-bold text-eg-ink">Cheese Chilli Omelette</h3>
+            <p class="text-xs text-eg-muted leading-relaxed">
+              Whisk fresh herbal-fed eggs with green chilli, cheddar, and microgreens for golden post-workout fuel.
+            </p>
+          </div>
+        </article>
+
+        <article class="editorial-card overflow-hidden">
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="assets/images/hero-egg-yolk.jpg" alt="Soft Boiled Golden Yolk Toast" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-eg-orange">6 Mins &bull; 13g Protein</span>
+            <h3 class="font-serif text-xl font-bold text-eg-ink">6-Minute Jammy Yolks</h3>
+            <p class="text-xs text-eg-muted leading-relaxed">
+              Why naturally lutein-rich orange yolks hold their creamy texture and flavour in soft-boiled prep.
+            </p>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SECTION 8: DIRECT WHATSAPP ORDER & FAQS ================= -->
+  <section id="contact" class="py-20 bg-white border-t border-eg-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+        <!-- Left: Quick Order Form -->
+        <div class="lg:col-span-6">
+          <div class="bg-eg-cream rounded-2xl p-6 sm:p-8 border border-eg-border">
+            <p class="eyebrow mb-2">DIRECT HOME &amp; GYM DELIVERY</p>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-eg-ink mb-2">
+              Quick WhatsApp Order
+            </h2>
+            <p class="text-xs text-eg-muted mb-6">
+              Delivered across Vasant Kunj, South Delhi, Gurugram, Noida &amp; Delhi NCR.
+            </p>
+
+            <form onsubmit="handleQuickOrder(event)" class="space-y-4">
+              <div>
+                <label class="block text-xs font-semibold text-eg-ink mb-1">Your Name</label>
+                <input id="order-name" type="text" required placeholder="e.g., Aarav Sharma" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-eg-border text-sm focus:outline-none focus:border-eg-orange">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-eg-ink mb-1">Delivery Area / Address</label>
+                <input id="order-address" type="text" required placeholder="e.g., B-Block, Vasant Kunj, New Delhi" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-eg-border text-sm focus:outline-none focus:border-eg-orange">
+              </div>
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-semibold text-eg-ink mb-1">Egg Variety</label>
+                  <select id="order-variety" class="w-full px-3 py-2.5 rounded-lg bg-white border border-eg-border text-sm focus:outline-none focus:border-eg-orange">
+                    <option>Premium Brown Eggs</option>
+                    <option>Farm Fresh White Eggs</option>
+                    <option>Free-Range Organic Eggs</option>
+                    <option>Desi &amp; Kadaknath Eggs</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-eg-ink mb-1">Pack Size</label>
+                  <select id="order-pack" class="w-full px-3 py-2.5 rounded-lg bg-white border border-eg-border text-sm focus:outline-none focus:border-eg-orange">
+                    <option>6 Eggs</option>
+                    <option selected>10 Eggs</option>
+                    <option>25 Eggs</option>
+                    <option>Monthly Subscription (60+ Eggs)</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-eg-ink mb-1">Notes (Optional)</label>
+                <input id="order-notes" type="text" placeholder="Morning slot preferred, call on arrival..." class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-eg-border text-sm focus:outline-none focus:border-eg-orange">
+              </div>
+              <button type="submit" class="w-full py-3 rounded-md bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-xs uppercase tracking-wider shadow-sm transition-colors flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-base"></i> Send Order on WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right: Compact FAQs -->
+        <div class="lg:col-span-6 space-y-4">
+          <p class="eyebrow">FREQUENTLY ASKED QUESTIONS</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-eg-ink mb-4">
+            Know Your Eggs
+          </h2>
+
+          <div class="space-y-3">
+            <div class="border border-eg-border rounded-xl overflow-hidden">
+              <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between font-semibold text-sm text-eg-ink bg-eg-cream/60 hover:bg-eg-cream">
+                <span>Why are EGGORA egg yolks naturally deep orange?</span>
+                <i class="fa-solid fa-chevron-down text-xs text-eg-orange transition-transform"></i>
+              </button>
+              <div class="faq-content hidden px-5 py-3 text-xs text-eg-muted leading-relaxed bg-white">
+                Our hens are fed a 100% vegetarian herbal diet including golden maize, marigold petals (rich in natural lutein), turmeric, and bajra millet—producing deep orange yolks with zero synthetic dyes.
+              </div>
+            </div>
+
+            <div class="border border-eg-border rounded-xl overflow-hidden">
+              <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between font-semibold text-sm text-eg-ink bg-eg-cream/60 hover:bg-eg-cream">
+                <span>What does 100% UV-Sanitized mean?</span>
+                <i class="fa-solid fa-chevron-down text-xs text-eg-orange transition-transform"></i>
+              </button>
+              <div class="faq-content hidden px-5 py-3 text-xs text-eg-muted leading-relaxed bg-white">
+                Before packing, every EGGORA egg passes through a calibrated UV-C sanitization tunnel that eliminates surface microbes while preserving the shell's natural protective cuticle.
+              </div>
+            </div>
+
+            <div class="border border-eg-border rounded-xl overflow-hidden">
+              <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between font-semibold text-sm text-eg-ink bg-eg-cream/60 hover:bg-eg-cream">
+                <span>How fast is delivery in Delhi NCR?</span>
+                <i class="fa-solid fa-chevron-down text-xs text-eg-orange transition-transform"></i>
+              </button>
+              <div class="faq-content hidden px-5 py-3 text-xs text-eg-muted leading-relaxed bg-white">
+                Orders placed via WhatsApp or phone (9958809935) are dispatched from our Vasant Kunj hub for same-day or next-morning delivery across Delhi, Gurugram, and Noida.
+              </div>
+            </div>
+
+            <div class="border border-eg-border rounded-xl overflow-hidden">
+              <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between font-semibold text-sm text-eg-ink bg-eg-cream/60 hover:bg-eg-cream">
+                <span>Do you offer bulk or gym subscription packs?</span>
+                <i class="fa-solid fa-chevron-down text-xs text-eg-orange transition-transform"></i>
+              </button>
+              <div class="faq-content hidden px-5 py-3 text-xs text-eg-muted leading-relaxed bg-white">
+                Yes! We supply 25-egg family trays as well as weekly and monthly high-protein subscriptions for fitness enthusiasts, cafes, and households.
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDITORIAL FOOTER ================= -->
+  <footer class="bg-eg-ink text-[#FDF6EC] pt-16 pb-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+
+        <div class="md:col-span-2 space-y-4">
+          <div class="flex items-center gap-2.5">
+            <span class="text-2xl font-extrabold tracking-tight text-white">EGG<span class="text-eg-orange">O</span>RA</span>
+            <span class="text-[10px] tracking-[0.25em] uppercase font-bold text-eg-yolk">NUTRITION PVT LTD</span>
+          </div>
+          <p class="text-xs text-gray-300 leading-relaxed max-w-md">
+            Farm-fresh, 100% UV-sanitized eggs backed by herbal vegetarian hen feed and 11 rigorous safety checks.
+          </p>
+          <div class="text-xs text-gray-400 space-y-1">
+            <p><i class="fa-solid fa-location-dot text-eg-orange mr-1.5"></i> Plot No. 220, B-Block, Vasant Kunj, New Delhi - 110070</p>
+            <p><i class="fa-solid fa-certificate text-emerald-400 mr-1.5"></i> FSSAI Lic. Nos.: 233260110004790 &amp; 10012011000168</p>
+          </div>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-eg-yolk">Explore</h4>
+          <ul class="space-y-2 text-xs text-gray-300">
+            <li><a href="#products" class="hover:text-eg-orange transition-colors">Our Egg Range</a></li>
+            <li><a href="#yolk-secret" class="hover:text-eg-orange transition-colors">Herbal Feed Diagram</a></li>
+            <li><a href="#farm-story" class="hover:text-eg-orange transition-colors">Farm Transparency</a></li>
+            <li><a href="#safety-checks" class="hover:text-eg-orange transition-colors">11 Safety Checks</a></li>
+            <li><a href="#nutrition" class="hover:text-eg-orange transition-colors">Nutrition Facts</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-eg-yolk">Contact Us</h4>
+          <p class="text-sm font-bold text-white">+91 9958809935</p>
+          <a href="https://wa.me/919958809935?text=Hi%20EGGORA!%20I%20would%20like%20to%20order%20eggs." target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs font-bold transition-colors">
+            <i class="fa-brands fa-whatsapp text-sm"></i> Chat on WhatsApp
+          </a>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-400 gap-2">
+        <p>&copy; <span id="year">2026</span> EGGORA NUTRITION PVT LTD. All rights reserved.</p>
+        <p>Barcode: 8 906118 410006 &bull; Delhi NCR</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MOBILE STICKY ACTION BAR ================= -->
+  <div class="fixed bottom-0 inset-x-0 z-40 bg-white border-t border-eg-border py-2.5 px-4 md:hidden shadow-lg flex items-center gap-3">
+    <a href="tel:+919958809935" class="flex-1 py-3 rounded-lg bg-eg-ink text-white font-bold text-xs flex items-center justify-center gap-2">
+      <i class="fa-solid fa-phone text-eg-yolk"></i> Call 9958809935
+    </a>
+    <a href="https://wa.me/919958809935?text=Hi%20EGGORA!%20I%20would%20like%20to%20order%20eggs." target="_blank" class="flex-1 py-3 rounded-lg bg-[#25D366] text-white font-bold text-xs flex items-center justify-center gap-2">
+      <i class="fa-brands fa-whatsapp text-base"></i> Order WhatsApp
+    </a>
+  </div>
+
+  <!-- ================= INTERACTIVE SCRIPTS ================= -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+      mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+    }
+
+    // Video Play/Pause Toggle for Hero, Farm & Safety Videos
+    function toggleVideo(videoId, btn) {
+      const vid = document.getElementById(videoId);
+      const icon = btn.querySelector('i');
+      if (!vid) return;
+      if (vid.paused) {
+        vid.play();
+        icon.className = 'fa-solid fa-pause text-sm';
+      } else {
+        vid.pause();
+        icon.className = 'fa-solid fa-play text-sm ml-0.5';
+      }
+    }
+
+    // Tap-to-Play/Pause on Vertical Social Reels
+    function toggleReel(card) {
+      const vid = card.querySelector('video');
+      const indicator = card.querySelector('.reel-play-indicator');
+      if (!vid) return;
+      if (vid.paused) {
+        vid.play();
+        indicator.classList.add('hidden');
+      } else {
+        vid.pause();
+        indicator.classList.remove('hidden');
+      }
+    }
+
+    // Product Pack Size Selector
+    function selectPack(productKey, packSize, clickedBtn) {
+      const container = document.getElementById('pack-selector-' + productKey);
+      if (container) {
+        container.querySelectorAll('button').forEach(btn => {
+          btn.className = 'pack-btn py-1.5 text-xs font-semibold rounded border border-eg-border text-eg-ink hover:border-eg-orange';
+        });
+        clickedBtn.className = 'pack-btn py-1.5 text-xs font-bold rounded border border-eg-orange bg-eg-orange text-white';
+      }
+
+      const waBtn = document.getElementById('wa-btn-' + productKey);
+      if (waBtn) {
+        const names = {
+          brown: 'EGGORA Premium Brown Eggs',
+          white: 'EGGORA Farm Fresh White Eggs',
+          organic: 'EGGORA Free-Range Organic Eggs',
+          desi: 'EGGORA Desi & Kadaknath Eggs'
+        };
+        const text = `Hi EGGORA! I would like to order ${names[productKey] || 'EGGORA Eggs'} (Pack of ${packSize}). Please confirm delivery time and price.`;
+        waBtn.href = `https://wa.me/919958809935?text=${encodeURIComponent(text)}`;
+      }
+    }
+
+    // FAQ Accordion
+    function toggleFaq(btn) {
+      const content = btn.nextElementSibling;
+      const icon = btn.querySelector('.fa-chevron-down');
+      const isHidden = content.classList.contains('hidden');
+      document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+      document.querySelectorAll('.fa-chevron-down').forEach(i => i.classList.remove('rotate-180'));
+      if (isHidden) {
+        content.classList.remove('hidden');
+        if (icon) icon.classList.add('rotate-180');
+      }
+    }
+
+    // Quick Order Form -> WhatsApp
+    function handleQuickOrder(e) {
+      e.preventDefault();
+      const name = document.getElementById('order-name').value.trim();
+      const address = document.getElementById('order-address').value.trim();
+      const variety = document.getElementById('order-variety').value;
+      const pack = document.getElementById('order-pack').value;
+      const notes = document.getElementById('order-notes').value.trim();
+
+      let msg = `*NEW EGGORA ORDER REQUEST*\n-----------------------------\n`;
+      msg += `Customer: ${name}\nDelivery Area: ${address}\nEgg Variety: ${variety}\nPack: ${pack}\n`;
+      if (notes) msg += `Notes: ${notes}\n`;
+      msg += `-----------------------------\nPlease confirm price & delivery slot.`;
+
+      window.open(`https://wa.me/919958809935?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+  </script>
+</body>
+</html>
